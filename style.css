@@ -42,3 +42,5 @@ header a.brand span { font-size:0; }
 /* Extend police reflections to every public page */
 main:not(.home-page)::before{position:absolute;inset:0;background:radial-gradient(ellipse at 0% 35%,rgba(255,25,45,.45),transparent 55%),radial-gradient(ellipse at 100% 55%,rgba(25,95,255,.45),transparent 55%);animation:raw-siren-glow 5s ease-in-out infinite!important;pointer-events:none;z-index:0}
 @media(prefers-reduced-motion:reduce){main:not(.home-page)::before{animation:none!important;opacity:.25}}
+
+html[data-raw-theme]:not([data-raw-theme=original]) body{background-color:var(--bg)}html[data-raw-theme]:not([data-raw-theme=original]) header{border-bottom-color:var(--primary)}html[data-raw-theme]:not([data-raw-theme=original]) main article{border-color:var(--line)}#raw-season{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:4;color:var(--primary)}#raw-season span{position:absolute;top:-40px;opacity:.5;animation:raw-season-fall linear infinite}@keyframes raw-season-fall{to{transform:translate(45px,110vh) rotate(100deg)}}@media(prefers-reduced-motion:reduce){#raw-season{display:none}}
